@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R2
+Random Forest,2.6381,5.0321,0.525
+Gradient Boosting,2.7039,5.1106,0.5101
+HistGradientBoosting,2.7443,5.1228,0.5077
+Linear Regression,3.3089,5.1076,0.5107
+Median Baseline,4.6452,7.5018,-0.0556
