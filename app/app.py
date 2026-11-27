@@ -613,15 +613,15 @@ st.markdown(
     - Long Short-Term Memory (LSTM)
     
     Random Forest is used for live dashboard predictions
-    because it performed better on the held-out test dataset.
+    because it achieved a lower MAE on the validation dataset.
     LSTM is included as a comparison model.
     """
 )
 
 comparison_data = pd.DataFrame(
     {
-        "Random Forest": [4.4257, 7.1773, 0.6694],
-        "LSTM": [9.2693, 12.1393, 0.0544]
+        "Random Forest": [3.4374, 5.6259, 0.4404],
+        "LSTM": [3.6254, 5.6081, 0.4439]
     },
     index=["MAE", "RMSE", "R²"]
 )
